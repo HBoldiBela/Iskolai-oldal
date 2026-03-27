@@ -1,4 +1,4 @@
-# Bootstrap 5 demo contact page
+# Bootstrap 5 Iskola oldal
 
 ## GitHub
     git init
